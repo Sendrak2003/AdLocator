@@ -1,0 +1,64 @@
+Яндекс.Директ:/ru
+Ревдинский рабочий:/ru/svrd/revda,/ru/svrd/pervik
+Газета уральских москвичей:/ru/msk,/ru/permobl,/ru/chelobl
+Крутая реклама:/ru/svrd
+Московский Вестник:/ru/msk
+Питерские Афиши:/ru/spb
+Урал Медиа:/ru/ural,/ru/ural/ekb
+Сибирские Новости:/ru/sib,/ru/sib/novosib
+Дальневосточный Рекламщик:/ru/dv,/ru/dv/vladivostok
+Поволжский Бизнес:/ru/povolzhye,/ru/povolzhye/samara
+Южный Партнёр:/ru/south,/ru/south/krasnodar
+Северо-Запад ONLINE:/ru/nw,/ru/nw/pskov
+Средняя Полоса LIVE:/ru/center,/ru/center/tula
+Калининград Сегодня:/ru/kaliningrad
+Крым Медиа:/ru/crimea
+Башкирские Огни:/ru/bashkortostan,/ru/bashkortostan/ufa
+Татарстан Реклама:/ru/tatarstan,/ru/tatarstan/kazan
+Пермский Край Новости:/ru/permobl,/ru/permobl/perm
+Челябинский Обзор:/ru/chelobl,/ru/chelobl/chel
+Свердловская Лента:/ru/svrd,/ru/svrd/ekb,/ru/svrd/revda
+Алтай Плюс:/ru/sib/altai
+Хакасия PR:/ru/sib/khakasia
+Кузбасс Медиа:/ru/sib/kuzbass
+Омские Будни:/ru/sib/omsk
+Красноярский Телегид:/ru/sib/krasnoyarsk
+Якутия Сегодня:/ru/dv/yakutia
+Приморский Курьер:/ru/dv/primorye
+Бурятия РУ:/ru/sib/buryatia
+Коми Инфо:/ru/nw/komi
+Марий Эл Реклама:/ru/volga/mari-el
+Мордовия Дела:/ru/volga/mordovia
+Чувашия Медиа:/ru/volga/chuvashia
+Нижегородский Портал:/ru/volga/nnovgorod
+Ростовская Афиша:/ru/south/rostov
+Ставрополь Сегодня:/ru/south/stavropol
+Кубань Онлайн:/ru/south/krasnodar
+Астрахань Медиа:/ru/south/astrakhan
+Воронеж Регион:/ru/center/voronezh
+Тверская Жизнь:/ru/nw/tver
+Новгородское Обозрение:/ru/nw/novgorod
+Псковские Ведомости:/ru/nw/pskov
+Архангельский Бизнес:/ru/nw/arkhangelsk
+Карелия Сегодня:/ru/nw/karelia
+Мурманский Берег:/ru/nw/murmansk
+Брянские Новости:/ru/center/bryansk
+Курская Лента:/ru/center/kursk
+Орловский Край:/ru/center/orel
+Белгород Медиа:/ru/center/belgorod
+Тульский Форум:/ru/center/tula
+Рязанская Площадка:/ru/center/ryazan
+Саратов Плюс:/ru/povolzhye/saratov
+Волгоград Онлайн:/ru/povolzhye/volgograd
+Пензенский Двор:/ru/povolzhye/penza
+Ульяновские Вести:/ru/povolzhye/ulyanovsk
+Самарский Курьер:/ru/povolzhye/samara
+Казань Афиша:/ru/tatarstan/kazan
+Уфа Медиа:/ru/bashkortostan/ufa
+Екатеринбург Портал:/ru/svrd/ekb
+Челябинск Сегодня:/ru/chelobl/chel
+Пермь Афиша:/ru/permobl/perm
+Новосибирск Онлайн:/ru/sib/novosib
+Краснодар Медиа:/ru/south/krasnodar
+Санкт‑Петербург Афиша:/ru/spb
+Москва Сити PR:/ru/msk
